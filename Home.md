@@ -1,8 +1,4 @@
-欢迎使用阿里云智能编码插件Cosy！
+# 全新品牌升级
 
-* [插件介绍](https://alibaba-cloud-toolkit.github.io/cosy/#/zh-cn/README)
-* [快速开始](https://alibaba-cloud-toolkit.github.io/cosy/#/zh-cn/guide/quickstart)
-* [代码智能补全](https://alibaba-cloud-toolkit.github.io/cosy/#/zh-cn/guide/how-to-use-completion)
-* [代码示例搜索](https://alibaba-cloud-toolkit.github.io/cosy/#/zh-cn/guide/how-to-use-codesearch)
-* [隐私协议](https://alibaba-cloud-toolkit.github.io/cosy/#/zh-cn/guide/privacy-policy)
-* [FAQ](https://alibaba-cloud-toolkit.github.io/cosy/#/zh-cn/guide/faq)
+阿里云智能编码插件品牌升级为[通义灵码](https://tongyi.aliyun.com/lingma)，欢迎查看[通义灵码帮助手册](https://help.aliyun.com/document_detail/2590613.html)，同时也期待你在 IDE 客户端中将插件升级，我在通义灵码等你，一起开启智能编码之旅。
+
